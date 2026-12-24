@@ -1,0 +1,28 @@
+name: Demo
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 1 * *"
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+      - name: "Import both test runs"
+        run: |
+          export PATH="$PWD/.venv/bin:$PATH"
+          osel import deepeval results_old.json -o a.json
+          osel import deepeval results_new.json -o b.json
+      - name: "Compare them"
+        run: |
+          export PATH="$PWD/.venv/bin:$PATH"
+          osel compare a.json b.json --paired-method auto
+      - name: "Use it as a gate. It fails here, because the paired 95% interval is entirely below zero"
+        run: |
+          export PATH="$PWD/.venv/bin:$PATH"
+          osel check --baseline a.json --current b.json --require-ci --paired-method auto && exit 1 || test $? -eq 1

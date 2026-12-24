@@ -1,0 +1,482 @@
+[
+ {
+  "id": "sum-001",
+  "question": "What is 69 + 83?",
+  "expected": "152",
+  "answer": "152"
+ },
+ {
+  "id": "sum-002",
+  "question": "What is 36 + 35?",
+  "expected": "71",
+  "answer": "71"
+ },
+ {
+  "id": "sum-003",
+  "question": "What is 24 + 69?",
+  "expected": "93",
+  "answer": "93"
+ },
+ {
+  "id": "sum-004",
+  "question": "What is 93 + 17?",
+  "expected": "110",
+  "answer": "120"
+ },
+ {
+  "id": "sum-005",
+  "question": "What is 90 + 95?",
+  "expected": "185",
+  "answer": "185"
+ },
+ {
+  "id": "sum-006",
+  "question": "What is 20 + 19?",
+  "expected": "39",
+  "answer": "39"
+ },
+ {
+  "id": "sum-007",
+  "question": "What is 15 + 71?",
+  "expected": "86",
+  "answer": "86"
+ },
+ {
+  "id": "sum-008",
+  "question": "What is 78 + 41?",
+  "expected": "119",
+  "answer": "119"
+ },
+ {
+  "id": "sum-009",
+  "question": "What is 70 + 95?",
+  "expected": "165",
+  "answer": "165"
+ },
+ {
+  "id": "sum-010",
+  "question": "What is 22 + 44?",
+  "expected": "66",
+  "answer": "66"
+ },
+ {
+  "id": "sum-011",
+  "question": "What is 15 + 20?",
+  "expected": "35",
+  "answer": "35"
+ },
+ {
+  "id": "sum-012",
+  "question": "What is 61 + 20?",
+  "expected": "81",
+  "answer": "71"
+ },
+ {
+  "id": "sum-013",
+  "question": "What is 38 + 18?",
+  "expected": "56",
+  "answer": "56"
+ },
+ {
+  "id": "sum-014",
+  "question": "What is 65 + 21?",
+  "expected": "86",
+  "answer": "86"
+ },
+ {
+  "id": "sum-015",
+  "question": "What is 23 + 51?",
+  "expected": "74",
+  "answer": "74"
+ },
+ {
+  "id": "sum-016",
+  "question": "What is 27 + 29?",
+  "expected": "56",
+  "answer": "56"
+ },
+ {
+  "id": "sum-017",
+  "question": "What is 71 + 74?",
+  "expected": "145",
+  "answer": "145"
+ },
+ {
+  "id": "sum-018",
+  "question": "What is 77 + 36?",
+  "expected": "113",
+  "answer": "113"
+ },
+ {
+  "id": "sum-019",
+  "question": "What is 62 + 65?",
+  "expected": "127",
+  "answer": "127"
+ },
+ {
+  "id": "sum-020",
+  "question": "What is 87 + 50?",
+  "expected": "137",
+  "answer": "137"
+ },
+ {
+  "id": "sum-021",
+  "question": "What is 89 + 94?",
+  "expected": "183",
+  "answer": "183"
+ },
+ {
+  "id": "sum-022",
+  "question": "What is 68 + 45?",
+  "expected": "113",
+  "answer": "113"
+ },
+ {
+  "id": "sum-023",
+  "question": "What is 49 + 61?",
+  "expected": "110",
+  "answer": "110"
+ },
+ {
+  "id": "sum-024",
+  "question": "What is 93 + 43?",
+  "expected": "136",
+  "answer": "136"
+ },
+ {
+  "id": "sum-025",
+  "question": "What is 70 + 28?",
+  "expected": "98",
+  "answer": "108"
+ },
+ {
+  "id": "sum-026",
+  "question": "What is 61 + 35?",
+  "expected": "96",
+  "answer": "96"
+ },
+ {
+  "id": "sum-027",
+  "question": "What is 90 + 43?",
+  "expected": "133",
+  "answer": "133"
+ },
+ {
+  "id": "sum-028",
+  "question": "What is 82 + 37?",
+  "expected": "119",
+  "answer": "129"
+ },
+ {
+  "id": "sum-029",
+  "question": "What is 65 + 18?",
+  "expected": "83",
+  "answer": "83"
+ },
+ {
+  "id": "sum-030",
+  "question": "What is 44 + 42?",
+  "expected": "86",
+  "answer": "86"
+ },
+ {
+  "id": "sum-031",
+  "question": "What is 88 + 74?",
+  "expected": "162",
+  "answer": "162"
+ },
+ {
+  "id": "sum-032",
+  "question": "What is 20 + 28?",
+  "expected": "48",
+  "answer": "48"
+ },
+ {
+  "id": "sum-033",
+  "question": "What is 90 + 90?",
+  "expected": "180",
+  "answer": "180"
+ },
+ {
+  "id": "sum-034",
+  "question": "What is 38 + 14?",
+  "expected": "52",
+  "answer": "52"
+ },
+ {
+  "id": "sum-035",
+  "question": "What is 19 + 17?",
+  "expected": "36",
+  "answer": "36"
+ },
+ {
+  "id": "sum-036",
+  "question": "What is 28 + 23?",
+  "expected": "51",
+  "answer": "51"
+ },
+ {
+  "id": "sum-037",
+  "question": "What is 54 + 96?",
+  "expected": "150",
+  "answer": "150"
+ },
+ {
+  "id": "sum-038",
+  "question": "What is 72 + 57?",
+  "expected": "129",
+  "answer": "130"
+ },
+ {
+  "id": "sum-039",
+  "question": "What is 93 + 21?",
+  "expected": "114",
+  "answer": "114"
+ },
+ {
+  "id": "sum-040",
+  "question": "What is 29 + 21?",
+  "expected": "50",
+  "answer": "50"
+ },
+ {
+  "id": "sum-041",
+  "question": "What is 17 + 28?",
+  "expected": "45",
+  "answer": "45"
+ },
+ {
+  "id": "sum-042",
+  "question": "What is 21 + 65?",
+  "expected": "86",
+  "answer": "76"
+ },
+ {
+  "id": "sum-043",
+  "question": "What is 91 + 96?",
+  "expected": "187",
+  "answer": "187"
+ },
+ {
+  "id": "sum-044",
+  "question": "What is 21 + 22?",
+  "expected": "43",
+  "answer": "43"
+ },
+ {
+  "id": "sum-045",
+  "question": "What is 65 + 54?",
+  "expected": "119",
+  "answer": "129"
+ },
+ {
+  "id": "sum-046",
+  "question": "What is 70 + 68?",
+  "expected": "138",
+  "answer": "148"
+ },
+ {
+  "id": "sum-047",
+  "question": "What is 77 + 15?",
+  "expected": "92",
+  "answer": "92"
+ },
+ {
+  "id": "sum-048",
+  "question": "What is 41 + 26?",
+  "expected": "67",
+  "answer": "67"
+ },
+ {
+  "id": "sum-049",
+  "question": "What is 74 + 44?",
+  "expected": "118",
+  "answer": "118"
+ },
+ {
+  "id": "sum-050",
+  "question": "What is 90 + 37?",
+  "expected": "127",
+  "answer": "127"
+ },
+ {
+  "id": "sum-051",
+  "question": "What is 68 + 75?",
+  "expected": "143",
+  "answer": "143"
+ },
+ {
+  "id": "sum-052",
+  "question": "What is 37 + 93?",
+  "expected": "130",
+  "answer": "140"
+ },
+ {
+  "id": "sum-053",
+  "question": "What is 37 + 39?",
+  "expected": "76",
+  "answer": "76"
+ },
+ {
+  "id": "sum-054",
+  "question": "What is 38 + 29?",
+  "expected": "67",
+  "answer": "67"
+ },
+ {
+  "id": "sum-055",
+  "question": "What is 17 + 20?",
+  "expected": "37",
+  "answer": "38"
+ },
+ {
+  "id": "sum-056",
+  "question": "What is 72 + 47?",
+  "expected": "119",
+  "answer": "118"
+ },
+ {
+  "id": "sum-057",
+  "question": "What is 78 + 75?",
+  "expected": "153",
+  "answer": "153"
+ },
+ {
+  "id": "sum-058",
+  "question": "What is 91 + 69?",
+  "expected": "160",
+  "answer": "160"
+ },
+ {
+  "id": "sum-059",
+  "question": "What is 89 + 17?",
+  "expected": "106",
+  "answer": "106"
+ },
+ {
+  "id": "sum-060",
+  "question": "What is 84 + 14?",
+  "expected": "98",
+  "answer": "98"
+ },
+ {
+  "id": "sum-061",
+  "question": "What is 46 + 42?",
+  "expected": "88",
+  "answer": "88"
+ },
+ {
+  "id": "sum-062",
+  "question": "What is 26 + 69?",
+  "expected": "95",
+  "answer": "95"
+ },
+ {
+  "id": "sum-063",
+  "question": "What is 59 + 21?",
+  "expected": "80",
+  "answer": "80"
+ },
+ {
+  "id": "sum-064",
+  "question": "What is 34 + 13?",
+  "expected": "47",
+  "answer": "47"
+ },
+ {
+  "id": "sum-065",
+  "question": "What is 40 + 46?",
+  "expected": "86",
+  "answer": "86"
+ },
+ {
+  "id": "sum-066",
+  "question": "What is 76 + 90?",
+  "expected": "166",
+  "answer": "166"
+ },
+ {
+  "id": "sum-067",
+  "question": "What is 40 + 23?",
+  "expected": "63",
+  "answer": "73"
+ },
+ {
+  "id": "sum-068",
+  "question": "What is 28 + 69?",
+  "expected": "97",
+  "answer": "97"
+ },
+ {
+  "id": "sum-069",
+  "question": "What is 12 + 60?",
+  "expected": "72",
+  "answer": "72"
+ },
+ {
+  "id": "sum-070",
+  "question": "What is 38 + 24?",
+  "expected": "62",
+  "answer": "62"
+ },
+ {
+  "id": "sum-071",
+  "question": "What is 23 + 51?",
+  "expected": "74",
+  "answer": "74"
+ },
+ {
+  "id": "sum-072",
+  "question": "What is 14 + 56?",
+  "expected": "70",
+  "answer": "70"
+ },
+ {
+  "id": "sum-073",
+  "question": "What is 65 + 47?",
+  "expected": "112",
+  "answer": "122"
+ },
+ {
+  "id": "sum-074",
+  "question": "What is 20 + 66?",
+  "expected": "86",
+  "answer": "86"
+ },
+ {
+  "id": "sum-075",
+  "question": "What is 29 + 72?",
+  "expected": "101",
+  "answer": "100"
+ },
+ {
+  "id": "sum-076",
+  "question": "What is 78 + 98?",
+  "expected": "176",
+  "answer": "186"
+ },
+ {
+  "id": "sum-077",
+  "question": "What is 23 + 40?",
+  "expected": "63",
+  "answer": "63"
+ },
+ {
+  "id": "sum-078",
+  "question": "What is 83 + 93?",
+  "expected": "176",
+  "answer": "176"
+ },
+ {
+  "id": "sum-079",
+  "question": "What is 83 + 44?",
+  "expected": "127",
+  "answer": "127"
+ },
+ {
+  "id": "sum-080",
+  "question": "What is 90 + 38?",
+  "expected": "128",
+  "answer": "129"
+ }
+]
